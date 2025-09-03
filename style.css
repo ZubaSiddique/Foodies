@@ -1,0 +1,569 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    }
+nav{
+    max-width: 900px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+nav h1{
+    color: gray;
+    font-size: 30px;
+}
+nav span{
+    color: rgb(214, 27, 27);
+    font-size: 30px;
+}
+.items{
+    display: flex;
+}
+.items{
+    list-style: none;
+    gap: 20px;
+   
+}
+.items a{
+    text-decoration:  none;
+    font-size: 22px;
+    color: black;
+}
+.items a:hover{
+    color: rgb(211, 17, 17);
+}
+.home{
+    height: 550px;
+     max-width: 900px;
+     margin: auto;
+    }
+.home h1{
+    color: rgb(214, 27, 27);
+    padding-top: 150px;
+     font-size: 53px;
+    }
+.home h2{
+    color: black;
+    /* padding-left: 20px; */
+    font-size: 60px;
+}
+.home p{
+    padding-left: 20px;
+    line-height: 1.5;
+    font-size:  20px;
+}
+.home img{
+    box-sizing: border-box;
+    float: right;
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+   margin-right: 70px;
+      margin-top: 100px;
+   aspect-ratio: 1/1;
+}
+.home button{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 18px;
+    height: 45px;
+    width: 125px;
+    border-radius: 22px;
+    background-color: rgb(211, 17, 17);
+    color: white;
+    border: none;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+.home button:hover{
+    cursor: pointer;
+    transform: scale( 1.1);
+    background-color: #111;
+}
+
+.squares{
+    height: 200px;
+    gap: 40px;
+    margin-left: 200px;
+    max-width: 100%;
+    margin-right: 20px;
+    /* overflow: hidden; */
+}
+.squares img{
+    height: 200px;
+    width: 220px;
+    margin-right: 20px;
+    border: 2px solid #111;
+    transition: transform 0.3s ease; /* Smooth zoom transition */
+    transform-origin: center center; /* Zoom from the center */
+}
+
+.squares img:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+ 
+@media (max-width:400px) {
+    .squares{
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        /* flex-wrap: wrap; */
+        /* margin-left: 80px; */
+       margin-left: 0;
+        margin-bottom: 5px;
+        gap:15px;
+    }
+    .squares img{
+  /* width: 300px; */
+  height: 250px;
+  margin-left: 85px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .items {
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 10px;
+    }
+}
+@media screen and (max-width: 400px) { 
+    .home {
+        height: auto;
+        text-align: center;
+        padding: 20px;
+        overflow: hidden;
+    }
+    .home h1 {
+        font-size: 40px;
+        padding-top: 50px;
+    }
+    .home h2 {
+        font-size: 45px;
+    }
+    .home p {
+        font-size: 18px;
+        padding-left: 0;
+    }
+    .home img {
+        height: 300px;
+        width: 300px;
+        float: none;
+        margin: 20px auto;
+        display: block;
+    }
+    .home button {
+        margin-left: 0;
+        display: block;
+        margin: 20px auto;
+    }
+}
+   /* title headings */
+  
+.main{
+    height: fit-content;
+    margin-top: 30px;
+    position: relative;
+    display: flex;
+    gap: 20px;
+}
+.main img{
+    width: 98vw;
+    height: 850px;
+}
+
+
+.maincontainer
+{
+        position: absolute;
+    top: 43%;
+    left: 15%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* Space between boxes */
+    /* background-color: #1f1e1e; */
+}
+ .main .top{
+    position: relative;
+    left: 10px;
+    width: 300px;
+    height: 210px;
+    padding-right: 5px;
+    background-color:rgba(0, 0, 0, 0.7);
+    } 
+.one{
+    position: absolute;
+    top: 15px;  /* Move circle slightly out of box */
+    left: 15px;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(211, 17, 17);
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.3);
+}
+.text {
+    color: aliceblue;
+    padding-top: 60px; /* Adjust space between circle and text */
+    margin-left: 10px;
+}
+
+.text h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.text p {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.text a{
+    color: aliceblue;
+}
+
+@media screen and (max-width:400px) {
+    .main img{
+        display: none;
+        min-height: 1370px;
+    }
+    .main {
+        background-image: url('food/long2.jpg') !important;
+        min-height: 1370px;
+        /* width: 390px; */
+        background-size: 100% 1360px; 
+        background-repeat: no-repeat;
+         }
+         
+    .maincontainer{
+        top:3.5%;
+        left: 4.5%;
+        align-items: center;
+        /* left:0; */
+        /* text-align: center; */
+        gap: 17px;
+    }
+    .main .top{
+    left: 10px;
+    width: 320px;
+    height: 203px;
+    line-height: 0.8;
+    padding-right: 0%;
+     } 
+    .text h2 {
+    font-size: 18px;
+    margin-bottom: 3px;
+    margin-top: 7px;
+    padding-left: 4px;
+}
+.one{
+    top: 10px;
+    height:36px ;
+    width: 36px;
+    font-size:22px ;
+}
+.text p{
+   margin-right: 0%;
+   padding-right: 0%;
+   width: 315px;
+}
+.text{
+    margin-left: 10px;
+    /* margin-right: 2px; */
+}
+}
+
+/* menu */
+
+.menu h2{
+     padding-left: 48%;
+    padding-top: 2%;
+    font-size: 50px;
+}
+.textmenu{
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    padding-bottom: 1.5%;
+}
+
+.menu2{
+    width: 60%;
+    margin: 0 auto;
+    /* background-color: burlywood; */
+    height: auto;
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 40px;
+    flex-wrap: wrap;
+    padding-bottom: 30px;
+
+}
+.text{
+    padding-top: 50px;
+
+}
+.lowermenu {
+    position: relative;
+    /* text-align: center; */
+}
+ .info{
+    position: absolute;
+    width: 52%;
+    height: 98.5%;
+    padding: 30px;
+    background-color: rgba(10, 10, 10, 0.6);
+    top: 0%;
+} 
+ .info h2{
+    position: absolute; 
+     top: 10%;
+    padding-left: 0px;
+    color: aliceblue;    /* margin-right: auto; */
+}
+.info h4{
+    position: absolute;
+    top: 50%;
+    padding-left:30px ;
+    color: rgb(211, 17, 17);
+    font-size: 20px;
+}
+.info button{
+    position: absolute;
+    background: rgb(211, 17, 17);
+    color: white;
+    top: 70%;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    margin-top: 10px;
+    display: block;
+    width: 80%;
+    max-width: 120px;
+    margin-left: 5px;
+    margin-right: auto;
+    transition: 0.3s;
+}
+
+.info button:hover {
+    background: #d62839;
+    /* height: 100%;
+    width: 50%; */
+    
+} 
+.lowermenu img{
+    position :relative;
+    width: 380px;
+    height: 220px;
+    justify-content: space-between;
+    /* margin-right: 20px; */
+    object-fit: cover;
+    /* box-shadow: 0 4px 10px rgba(0,0,0,0.4); */
+}
+@media  screen and (max-width:400px) {
+    .textmenu{
+        width: 93%;
+        font-size: 15px;
+    }   
+    .menu2{
+        padding-left: 30px;
+    }
+    .menu h2{
+        padding-left: 35%;
+    }
+    .info{
+        padding: 10px;
+    }
+    .info h2{
+    padding-left: 1%;
+ font-size: 40px;
+    }
+    .menu2{
+        margin-left: 10px;
+    }
+    .lowermenu img{
+        width: 310px;
+    }
+}
+/* Footer */
+.mainfooter{
+    height: 440px;
+    width: 100vw;
+    background-color: #111;
+    display: flex;
+    /* justify-content: space-around; */
+    gap: 30px;
+}
+.redbody{
+    height: 440px;
+    width: 162px;
+    position: relative;
+    background-color: rgb(240, 13, 13);
+    margin-left: 442px;
+    z-index: 0;
+}
+.pic img{
+    margin-top: 22px;
+    margin-left: 300px;
+    height: 400px;
+    width: 290px;
+    position: absolute;
+    z-index: 1;
+}
+.textportion{
+    color: white;
+    padding-top: 30px;
+
+}
+.textportion h2{
+    padding-left: 110px;
+    font-size: 250%;
+}
+.textportion p{
+    padding-left: 60px;
+    font-size: 20px;
+}
+.mail{
+    display: flex;
+    gap: 140px;
+}
+.email-input{
+    border: none;
+    border-bottom: 2px solid rgb(227, 227, 227);
+    outline: none;
+    padding: 5px;
+    margin-top: 50px;
+    margin-left: 20px;
+    background-color: #111;
+    width: 150%;
+}
+.email-input::placeholder {
+    color: #999; /* Placeholder text color */
+    font-style: italic; /* Optional: Style the placeholder text */
+}
+.button{
+    background-color: rgb(211, 17, 17);
+    width: 85px;
+    height: 35px;
+    margin-top: 50px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15.5px;
+    color:rgb(227, 227, 227) ;
+}
+.button:hover{
+    cursor: pointer;
+    background-color: rgb(227, 227, 227);
+    color: #111;
+}
+.address{
+    margin-top: 50px;
+    display: flex;
+    gap: 100px;
+}
+.location{
+    color: rgb(227, 227, 227) ;
+}
+.location h2{
+    font-size: 28px;
+    padding-left: 70px;
+}
+.location p{
+    padding-left: 19px;
+    padding-top: 18px;
+    font-size: 18px;
+}
+.location h6{
+    font-size: 17px;
+    padding-left: 145px;
+}
+.location h5{
+    font-size: 16.5px;
+    padding-left: 110px;
+}
+.socialmedia h2{
+    color: rgb(227, 227, 227) ;
+    margin-bottom: 10px;
+}
+
+.socialmedia a{
+    display: inline-flex; /* Ensures proper alignment */
+    align-items: center;
+    justify-content: center;
+    width: 30px; 
+    height: 30px; 
+    background-color: rgb(227, 227, 227); /* Dark background */
+    color:#111; /* Icon color */
+    border-radius: 50%; /* Makes them round */
+    text-decoration: none; /* Removes default underline */
+    margin: 5px; /* Spacing between icons */
+    padding: 5px;
+    transition:transform 0.1s ease-out; /* Smooth hover effect */
+}
+.socialmedia a:hover{
+    transform: scale(1.1);
+}
+@media screen and (max-width:400px) {
+    .textportion h2 {
+         padding-left: 26%;
+    }
+    .textportion p{
+        padding-left: 10%;
+    }
+    .mainfooter{
+        flex-direction: column;
+        height: fit-content;
+    }
+    .location p{
+        font-size: 17px;
+    }
+    .location h6{
+        font-size: 15px;
+        padding-left: 80%;
+    }
+    .location h5{
+        font-size: 15px;
+    }
+    .pic img{
+        margin-left: 12%;
+        width: 260px;
+    }
+    .redbody{
+        margin-left: 42%;
+    }
+    .mail{
+        gap: 15.5%;
+    }
+    .email-input{
+        width: 113%;
+    }
+    .address{
+        /* gap: 70px; */
+        gap: 11%;
+        padding-bottom: 40px;
+    }
+    .socialmedia a{
+        margin: 3px;
+    }
+}
